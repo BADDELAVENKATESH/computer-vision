@@ -275,7 +275,7 @@ Users should obtain appropriate permission before processing images, videos, or 
 
 ## 👨‍💻 Developed By
 
-**Venkatesh and Sandeep Kumar**
+**Venkatesh , md.ibrahim, ganesh reddy, bharath kumar**
 
 AI-Powered Smart Surveillance and Object Detection System
 
